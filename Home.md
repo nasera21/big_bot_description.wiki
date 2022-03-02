@@ -1,0 +1,3 @@
+
+[AntarCreates_big_bot_description_WorkingThrough_Notes.docx](https://github.com/nasera21/big_bot_description/files/8171155/AntarCreates_big_bot_description_WorkingThrough_Notes.docx)
+
